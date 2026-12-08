@@ -1,5 +1,8 @@
 ## AO3 Web Reader
 
+> [!NOTE]
+> currently undergoing major refactoring, progress can be tracked [here](https://github.com/zNitche/ao3-web-reader/blob/v3.0.0/TODO.md)
+
 AO3 web reader / scraper app created using Flask, SQLite, Redis and Bootstrap, supporting:
 - Accounts authentication.
 - Getting works from AO3.
