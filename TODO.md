@@ -1,0 +1,12 @@
+- [x] sqlalchemy related refactoring (like ior)
+- [x] cached messaging removal
+- [ ] FE modernization
+- [ ] background workers refactoring, introduction of priority based queue system & canceling works
+- [ ] scraper errors logging (with user access)
+- [ ] generic scraping engine to support more sources
+- [ ] option to add/modify works/chapters by hand
+- [ ] [io_flask_toolkit](https://github.com/zNitche/io-flask-toolkit) integration
+- [ ] i18n
+- [ ] epub exported - proper chapters tracking
+- [ ] option to read whole work at once (without per chapter division)
+- [ ] project name change (to be decided)
